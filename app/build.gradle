@@ -44,4 +44,7 @@ dependencies {
 
     implementation 'com.google.firebase:firebase-analytics-ktx:21.2.0'
     implementation 'com.google.firebase:firebase-crashlytics:18.3.5'
+
+    // Timber Log
+    implementation "com.jakewharton.timber:timber:4.7.1"
 }
