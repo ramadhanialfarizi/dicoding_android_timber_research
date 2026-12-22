@@ -11,6 +11,10 @@ class MyApplication: Application() {
 
             // initiate Timber log
             Timber.plant(Timber.DebugTree())
+        } else {
+
+            // initiate Timber log for Release
+            Timber.plant(ReleaseTree())
         }
     }
 }
